@@ -1,0 +1,7 @@
+In Python you can access the file from Path.
+In Python you can read the files from read_text() method.
+In Python you can remove the extra blank line by rstrip() method.
+In Python you can choose the relative file path.
+In Python you can choose the absolute file path.
+In Python you can split the lines into set of lines by splitlines() method.
+In Python you can remove the extra white by lstrip() method.
